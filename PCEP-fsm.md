@@ -1,6 +1,4 @@
-# 消息流程
-
-# PCEP Finite State Machine
+# PCEP Finite State Machine （不会在本工程中实现状态机）
 ## 新的消息及功能（draft-ietf-pce-stateful-pce-12）
 
 | 参数        | 含义           | 普遍定义值  |
