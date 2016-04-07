@@ -8,4 +8,4 @@
 
 ## 小方面
 1. controlling_process不知有何用处
-2. 
+2. 在pcep_client.erl中handle_info消息需要重发open（of协议里表现为hello）吗？
