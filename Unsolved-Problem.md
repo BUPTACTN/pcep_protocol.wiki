@@ -45,4 +45,4 @@
                             NewState
                     end,
         {noreply, State#state{backend_state = NewBState}};
-除此以外，handle_info能够处理的消息还有ofp_connected, ofp_closed, timeout三种消息。估计linc_logic应该作为controlling_process的值被传入了pcep_protocol/pcep_client.erl中去，不过还没有找到相关的连接在哪里。
+除此以外，handle_info能够处理的消息还有ofp_connected, ofp_closed, timeout三种消息。估计linc_logic应该作为controlling_process的值被传入了pcep_protocol/pcep_client.erl中去，这个需要进入apps里面寻找。详情可见在LINC-SWITCH-PCEP中的[调用链分析](https://github.com/BUPTACTN/LINC-SWITCH-PCEP/wiki/calling-chain-from-apps-linc--to-apps-linc_us*--to-deps-of_protocol)
